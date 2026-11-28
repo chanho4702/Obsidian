@@ -1,0 +1,25 @@
+group	key	name	vs_ol_light	vs_ol_dark|pants
+skin	d	연한 분홍빛	11.67	14.61
+skin	a	밝은 살구	9.89	12.38
+skin	e	올리브 베이지	7.91	9.90
+skin	b	황갈	5.50	6.89
+skin	f	구릿빛	3.66	4.59
+skin	c	갈색	2.65	3.32
+hair	0	흑갈	1.12	1.40
+hair	1	밤색	2.14	2.68
+hair	2	금발	6.93	8.68
+hair	3	남흑	1.24	1.55
+hair	4	적갈	2.58	3.23
+hair	5	은회	7.65	9.58
+hair	6	벚꽃	6.64	8.32
+hair	7	청록	4.64	5.80
+shirt	planner	호박	8.19	5.08
+shirt	designer	자홍	4.21	2.61
+shirt	frontend	청록	6.30	3.91
+shirt	backend	남색	3.31	2.05
+shirt	ops	초록	5.31	3.29
+shirt	reviewer	진홍	3.69	2.29
+shirt	manager	보라	3.18	1.97
+shirt	ivory	아이보리	12.25	7.59
+shirt	charcoal	차콜	2.82	1.75
+shirt	sky	하늘	7.17	4.45
